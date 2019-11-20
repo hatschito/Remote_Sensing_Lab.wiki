@@ -1,3 +1,3 @@
-Welcome to the Remote_Sensing_Lab wiki!
+Welcome to the Remote Sensing Lab wiki!
 
 
