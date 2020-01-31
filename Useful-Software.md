@@ -1,4 +1,4 @@
 # Open Source Backup Solution
 
-[FreeFileSync](https://freefilesync.org/download.php)
+[FreeFileSync, an open source backup solution](https://freefilesync.org/download.php)
 
