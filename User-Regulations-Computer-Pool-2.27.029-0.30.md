@@ -1,4 +1,4 @@
-# User Regulations Computer Pool 2.27.029/0.30
+# User Regulations
 
 * The instructions for employees must be followed.
 * The pools primarily serve for courses of the Institute of Geosciences. Before using the pool, information about possible pool occupancy must be checked.
